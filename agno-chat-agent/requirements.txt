@@ -1,0 +1,13 @@
+# Agno AI Framework
+agno>=1.1.1
+
+# Optional: Specific model providers (one is required)
+# OpenAI
+openai>=1.0.0
+
+# Anthropic Claude
+anthropic>=0.39.0
+
+# Additional tools and utilities
+duckduckgo-search>=6.0.0
+python-dotenv>=1.0.0
